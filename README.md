@@ -9,16 +9,17 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [claude-bridge 1.41.0](https://github.com/guitaripod/claude-bridge/releases/tag/1.41.0) · Swift ⭐1 — Claude Code subscription as structured HTTP sessions
+- [omp-bridge v0.22.1](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.1) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
+- [claude-bridge 1.41.1](https://github.com/guitaripod/claude-bridge/releases/tag/1.41.1) · Swift ⭐1 — Claude Code subscription as structured HTTP sessions
+- [unrager 0.34.0](https://github.com/guitaripod/unrager/releases/tag/0.34.0) · Swift ⭐15 — Take the rage out of your x.com timeline
+- [kettle kettle 0.1.0-alpha.1](https://github.com/guitaripod/kettle/releases/tag/0.1.0-alpha.1) · Rust ⭐0 — A lean native Steam library client for Linux
+- [Crucible Crucible for Linux 2.16.0](https://github.com/guitaripod/Crucible/releases/tag/linux-2.16.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
 - [CodingAgentKit 0.72.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.72.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
-- [omp-bridge v0.22.0](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.0) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
-- [swiftnav.nvim v0.1.5](https://github.com/guitaripod/swiftnav.nvim/releases/tag/v0.1.5) · Lua ⭐0 — Xcode-style navigation for Swift in Neovim
-- [Crucible Crucible Server 0.8.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.8.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
+- [swiftnav.nvim v0.1.5](https://github.com/guitaripod/swiftnav.nvim/releases/tag/v0.1.5) · Lua ⭐1 — Xcode-style navigation for Swift in Neovim
 - [blackwall Blackwall 2.6.0](https://github.com/guitaripod/blackwall/releases/tag/2.6.0) · HTML ⭐1 — Rank open models on one NVIDIA RTX PRO 6000 Blackwell
 - [Tailscode 1.84](https://github.com/guitaripod/Tailscode/releases/tag/v1.84) · Swift ⭐17 — Claude Code, from all your devices.
 - [flaccy Flaccy Server 1.3.1](https://github.com/guitaripod/flaccy/releases/tag/server-v1.3.1) · Swift ⭐7 — A multi-platform music player
 - [baton-pass 0.1.0-alpha.1](https://github.com/guitaripod/baton-pass/releases/tag/0.1.0-alpha.1) · Rust ⭐0 — Hand a KDE Plasma desktop's mouse, keyboard and clipboard to the Mac beside it
-- [unrager 0.33.0](https://github.com/guitaripod/unrager/releases/tag/0.33.0) · Swift ⭐15 — Take the rage out of your x.com timeline
 - [shotcaller 0.2.0](https://github.com/guitaripod/shotcaller/releases/tag/v0.2.0) · Py ⭐0 — An LLM game master, DOOM-style overlays and an end-of-match map vote for IW4x
 - [prebake 0.1.0](https://github.com/guitaripod/prebake/releases/tag/0.1.0) · Rust ⭐0 — Bakes Steam's Vulkan shader caches while you are away
 - [rc-tui 0.5.0](https://github.com/guitaripod/rc-tui/releases/tag/0.5.0) · Rust ⭐0 — RevenueCat overview in the terminal.
@@ -48,7 +49,6 @@
 - [yoink 1.2.1](https://github.com/guitaripod/yoink/releases/tag/v1.2.1) · Py ⭐2 — A YouTube thumbnail toolbar
 - [recview 0.3.0](https://github.com/guitaripod/recview/releases/tag/0.3.0) · Rust ⭐2 — GPU-accelerated review window for screen recordings
 - [ps3catalog 1.1.0](https://github.com/guitaripod/ps3catalog/releases/tag/v1.1.0) · JS ⭐2 — Browse the entire PS3 Games catalogue
-- [remoteplay-display 1.1.0](https://github.com/guitaripod/remoteplay-display/releases/tag/1.1.0) · Py ⭐5 — Routes Steam Remote Play sessions to a dummy HDMI
 <!-- End Recent Releases -->
 
 ### `$ cat ~/blog/latest`

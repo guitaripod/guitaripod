@@ -9,9 +9,9 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [glint glint 0.3.0 — focus and spotlight](https://github.com/guitaripod/glint/releases/tag/v0.3.0) · Rust ⭐0 — Fast screenshots for KDE Plasma Wayland
+- [claude-bridge 1.43.2](https://github.com/guitaripod/claude-bridge/releases/tag/1.43.2) · Swift ⭐1 — Claude Code subscription as structured HTTP sessions
+- [glint 0.3.0](https://github.com/guitaripod/glint/releases/tag/v0.3.0) · Rust ⭐0 — Fast screenshots for KDE Plasma Wayland
 - [Tailscode 1.84.1](https://github.com/guitaripod/Tailscode/releases/tag/v1.84.1) · Swift ⭐18 — Claude Code, from all your devices.
-- [claude-bridge 1.43.1](https://github.com/guitaripod/claude-bridge/releases/tag/1.43.1) · Swift ⭐1 — Claude Code subscription as structured HTTP sessions
 - [omp-bridge v0.22.1](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.1) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
 - [unrager 0.34.0](https://github.com/guitaripod/unrager/releases/tag/0.34.0) · Swift ⭐15 — Take the rage out of your x.com timeline
 - [kettle kettle 0.1.0-alpha.1](https://github.com/guitaripod/kettle/releases/tag/0.1.0-alpha.1) · Rust ⭐0 — A lean native Steam library client for Linux

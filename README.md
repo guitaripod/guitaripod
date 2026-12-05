@@ -9,14 +9,14 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [claude-bridge 1.43.2](https://github.com/guitaripod/claude-bridge/releases/tag/1.43.2) · Swift ⭐1 — Claude Code subscription as structured HTTP sessions
+- [tailscode-server 1.52.1](https://github.com/guitaripod/tailscode-server/releases/tag/1.52.1) · Swift ⭐1 — Claude Code subscription as structured HTTP sessions
+- [CodingAgentKit 0.82.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.82.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
+- [omp-bridge v0.22.3](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.3) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
+- [Tailscode 1.85](https://github.com/guitaripod/Tailscode/releases/tag/v1.85) · Swift ⭐17 — Claude Code, from all your devices.
 - [glint 0.3.0](https://github.com/guitaripod/glint/releases/tag/v0.3.0) · Rust ⭐0 — Fast screenshots for KDE Plasma Wayland
-- [Tailscode 1.84.1](https://github.com/guitaripod/Tailscode/releases/tag/v1.84.1) · Swift ⭐18 — Claude Code, from all your devices.
-- [omp-bridge v0.22.1](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.1) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
 - [unrager 0.34.0](https://github.com/guitaripod/unrager/releases/tag/0.34.0) · Swift ⭐15 — Take the rage out of your x.com timeline
 - [kettle kettle 0.1.0-alpha.1](https://github.com/guitaripod/kettle/releases/tag/0.1.0-alpha.1) · Rust ⭐0 — A lean native Steam library client for Linux
 - [Crucible Crucible for Linux 2.16.0](https://github.com/guitaripod/Crucible/releases/tag/linux-2.16.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
-- [CodingAgentKit 0.72.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.72.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [swiftnav.nvim v0.1.5](https://github.com/guitaripod/swiftnav.nvim/releases/tag/v0.1.5) · Lua ⭐1 — Xcode-style navigation for Swift in Neovim
 - [blackwall Blackwall 2.6.0](https://github.com/guitaripod/blackwall/releases/tag/2.6.0) · HTML ⭐1 — Rank open models on one NVIDIA RTX PRO 6000 Blackwell
 - [flaccy Flaccy Server 1.3.1](https://github.com/guitaripod/flaccy/releases/tag/server-v1.3.1) · Swift ⭐7 — A multi-platform music player
@@ -37,7 +37,7 @@
 - [nasa-rs 0.3.0](https://github.com/guitaripod/nasa-rs/releases/tag/0.3.0) · Rust ⭐2 — Rust SDK for the NASA API
 - [twitch-chat-speed 1.1.1](https://github.com/guitaripod/twitch-chat-speed/releases/tag/1.1.1) · JS ⭐0 — Chromium extension that lets you choose how fast Twitch chat moves
 - [buildvm 0.2.0](https://github.com/guitaripod/buildvm/releases/tag/0.2.0) · Shell ⭐0 — Agent-native iOS App Store builds from a stable-macOS VM
-- [delegate v0.4.0](https://github.com/guitaripod/delegate/releases/tag/v0.4.0) · Rust ⭐1 — Tiered task dispatcher: packets in, verified patches out
+- [delegate v0.4.0](https://github.com/guitaripod/delegate/releases/tag/v0.4.0) · Rust ⭐0 — Tiered task dispatcher: packets in, verified patches out
 - [grokipedia-redirect 1.0.0](https://github.com/guitaripod/grokipedia-redirect/releases/tag/v1.0.0) · JS ⭐0 — Browser extension that redirects Wikipedia articles to Grokipedia
 - [flyr v1.7.0](https://github.com/guitaripod/flyr/releases/tag/v1.7.0) · Rust ⭐12 — Search Google Flights from the terminal
 - [datashard 0.2.0](https://github.com/guitaripod/datashard/releases/tag/0.2.0) · Swift ⭐0 — Offline Cyberpunk 2077 text reader for iOS

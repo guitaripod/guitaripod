@@ -9,20 +9,20 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailscode-server 1.52.4](https://github.com/guitaripod/tailscode-server/releases/tag/1.52.4) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [tailscode-server 1.57.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.57.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [Crucible Crucible Server 0.12.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.12.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
 - [flaccy Flaccy Server 1.4.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.4.0) · Swift ⭐7 — A multi-platform music player
 - [CodingAgentKit 0.82.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.82.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [omp-bridge v0.22.3](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.3) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
-- [Tailscode 1.85](https://github.com/guitaripod/Tailscode/releases/tag/v1.85) · Swift ⭐17 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines, from iPhone, iPad, Mac and Linux over Tailscale.
+- [Tailscode 1.85](https://github.com/guitaripod/Tailscode/releases/tag/v1.85) · Swift ⭐18 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
 - [glint 0.3.0](https://github.com/guitaripod/glint/releases/tag/v0.3.0) · Rust ⭐0 — Fast screenshots for KDE Plasma Wayland
 - [unrager 0.34.0](https://github.com/guitaripod/unrager/releases/tag/0.34.0) · Swift ⭐15 — Take the rage out of your x.com timeline
 - [kettle kettle 0.1.0-alpha.1](https://github.com/guitaripod/kettle/releases/tag/0.1.0-alpha.1) · Rust ⭐0 — A lean native Steam library client for Linux
-- [Crucible Crucible for Linux 2.16.0](https://github.com/guitaripod/Crucible/releases/tag/linux-2.16.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
 - [swiftnav.nvim v0.1.5](https://github.com/guitaripod/swiftnav.nvim/releases/tag/v0.1.5) · Lua ⭐1 — Xcode-style navigation for Swift in Neovim
 - [blackwall Blackwall 2.6.0](https://github.com/guitaripod/blackwall/releases/tag/2.6.0) · HTML ⭐1 — Rank open models on one NVIDIA RTX PRO 6000 Blackwell
 - [baton-pass 0.1.0-alpha.1](https://github.com/guitaripod/baton-pass/releases/tag/0.1.0-alpha.1) · Rust ⭐0 — Hand a KDE Plasma desktop's mouse, keyboard and clipboard to the Mac beside it
 - [shotcaller 0.2.0](https://github.com/guitaripod/shotcaller/releases/tag/v0.2.0) · Py ⭐0 — An LLM game master, DOOM-style overlays and an end-of-match map vote for IW4x
-- [prebake 0.1.0](https://github.com/guitaripod/prebake/releases/tag/0.1.0) · Rust ⭐0 — Bakes Steam's Vulkan shader caches while you are away
+- [prebake 0.1.0](https://github.com/guitaripod/prebake/releases/tag/0.1.0) · Rust ⭐1 — Bakes Steam's Vulkan shader caches while you are away
 - [rc-tui 0.5.0](https://github.com/guitaripod/rc-tui/releases/tag/0.5.0) · Rust ⭐0 — RevenueCat overview in the terminal.
 - [clicker 0.2.3](https://github.com/guitaripod/clicker/releases/tag/v0.2.3) · Rust ⭐0 — Agent-native Apple TV remote
 - [gpulens 0.1.2](https://github.com/guitaripod/gpulens/releases/tag/0.1.2) · Rust ⭐0 — GPU monitor, in plain language. NVIDIA Linux native TUI with an optional local-LLM helper.

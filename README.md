@@ -9,7 +9,8 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailscode-server 1.57.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.57.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [tailbox Tailbox 0.1.2](https://github.com/guitaripod/tailbox/releases/tag/v0.1.2) · Swift ⭐0 — Dropbox-shaped file access over Tailscale for Linux and macOS
+- [tailscode-server 1.59.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.59.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
 - [Crucible Crucible Server 0.12.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.12.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
 - [flaccy Flaccy Server 1.4.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.4.0) · Swift ⭐7 — A multi-platform music player
 - [CodingAgentKit 0.82.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.82.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
@@ -47,8 +48,7 @@
 - [cp2077-fov-always-120 1.0.0](https://github.com/guitaripod/cp2077-fov-always-120/releases/tag/1.0.0) · Lua ⭐0 — Cyberpunk 2077 FOV 120 always mod
 - [tonight 0.1.2](https://github.com/guitaripod/tonight/releases/tag/0.1.2) · Rust ⭐0 — A decision engine for your Steam library
 - [tokenmaxxing 0.3.0](https://github.com/guitaripod/tokenmaxxing/releases/tag/0.3.0) · Rust ⭐0 — Native LLM usage dashboards for KDE and macOS
-- [yoink 1.2.1](https://github.com/guitaripod/yoink/releases/tag/v1.2.1) · Py ⭐2 — A YouTube thumbnail toolbar
-- [recview 0.3.0](https://github.com/guitaripod/recview/releases/tag/0.3.0) · Rust ⭐2 — GPU-accelerated review window for screen recordings
+- [yoink 1.2.1](https://github.com/guitaripod/yoink/releases/tag/v1.2.1) · JS ⭐2 — A YouTube thumbnail toolbar
 <!-- End Recent Releases -->
 
 ### `$ cat ~/blog/latest`
@@ -72,11 +72,11 @@
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                              Technologies                                    │
 ├──────────────────────────────────────────────────────────────────────────────┤
-│ Swift      ████████████████████████████████████░░░░░░░░░░░░░░  72.7% │
-│ Rust       ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  15.8% │
-│ Python     █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   3.4% │
-│ TypeScript █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   2.2% │
-│ C          ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.5% │
+│ Swift      ████████████████████████████████████░░░░░░░░░░░░░░  73.9% │
+│ Rust       ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  15.2% │
+│ Python     █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   3.3% │
+│ TypeScript ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   2.0% │
+│ C          ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.4% │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 

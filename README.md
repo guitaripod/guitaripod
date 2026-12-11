@@ -9,13 +9,13 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailbox Tailbox 0.1.2](https://github.com/guitaripod/tailbox/releases/tag/v0.1.2) · Swift ⭐0 — Dropbox-shaped file access over Tailscale for Linux and macOS
-- [tailscode-server 1.59.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.59.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [flaccy Flaccy Server 1.5.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.5.0) · Swift ⭐7 — A multi-platform music player
+- [Tailscode 2.0](https://github.com/guitaripod/Tailscode/releases/tag/v2.0) · Swift ⭐18 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
+- [tailscode-server 1.62.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.62.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [CodingAgentKit 0.92.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.92.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
+- [tailbox Tailbox 0.1.3](https://github.com/guitaripod/tailbox/releases/tag/0.1.3) · Swift ⭐0 — Dropbox-shaped file access over Tailscale for Linux and macOS
 - [Crucible Crucible Server 0.12.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.12.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
-- [flaccy Flaccy Server 1.4.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.4.0) · Swift ⭐7 — A multi-platform music player
-- [CodingAgentKit 0.82.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.82.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [omp-bridge v0.22.3](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.3) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
-- [Tailscode 1.85](https://github.com/guitaripod/Tailscode/releases/tag/v1.85) · Swift ⭐18 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
 - [glint 0.3.0](https://github.com/guitaripod/glint/releases/tag/v0.3.0) · Rust ⭐0 — Fast screenshots for KDE Plasma Wayland
 - [unrager 0.34.0](https://github.com/guitaripod/unrager/releases/tag/0.34.0) · Swift ⭐15 — Take the rage out of your x.com timeline
 - [kettle kettle 0.1.0-alpha.1](https://github.com/guitaripod/kettle/releases/tag/0.1.0-alpha.1) · Rust ⭐0 — A lean native Steam library client for Linux

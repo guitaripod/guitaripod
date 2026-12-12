@@ -9,9 +9,9 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
+- [tailscode-server 1.64.1](https://github.com/guitaripod/tailscode-server/releases/tag/1.64.1) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
 - [flaccy Flaccy Server 1.5.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.5.0) · Swift ⭐7 — A multi-platform music player
 - [Tailscode 2.0](https://github.com/guitaripod/Tailscode/releases/tag/v2.0) · Swift ⭐18 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
-- [tailscode-server 1.62.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.62.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
 - [CodingAgentKit 0.92.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.92.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [tailbox Tailbox 0.1.3](https://github.com/guitaripod/tailbox/releases/tag/0.1.3) · Swift ⭐0 — Dropbox-shaped file access over Tailscale for Linux and macOS
 - [Crucible Crucible Server 0.12.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.12.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV

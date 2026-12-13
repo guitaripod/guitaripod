@@ -9,9 +9,9 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailscode-server 1.64.1](https://github.com/guitaripod/tailscode-server/releases/tag/1.64.1) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [tailscode-server 1.65.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.65.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [Tailscode 2.0.1](https://github.com/guitaripod/Tailscode/releases/tag/v2.0.1) · Swift ⭐18 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
 - [flaccy Flaccy Server 1.5.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.5.0) · Swift ⭐7 — A multi-platform music player
-- [Tailscode 2.0](https://github.com/guitaripod/Tailscode/releases/tag/v2.0) · Swift ⭐18 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
 - [CodingAgentKit 0.92.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.92.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [tailbox Tailbox 0.1.3](https://github.com/guitaripod/tailbox/releases/tag/0.1.3) · Swift ⭐0 — Dropbox-shaped file access over Tailscale for Linux and macOS
 - [Crucible Crucible Server 0.12.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.12.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
@@ -23,7 +23,7 @@
 - [blackwall Blackwall 2.6.0](https://github.com/guitaripod/blackwall/releases/tag/2.6.0) · HTML ⭐1 — Rank open models on one NVIDIA RTX PRO 6000 Blackwell
 - [baton-pass 0.1.0-alpha.1](https://github.com/guitaripod/baton-pass/releases/tag/0.1.0-alpha.1) · Rust ⭐0 — Hand a KDE Plasma desktop's mouse, keyboard and clipboard to the Mac beside it
 - [shotcaller 0.2.0](https://github.com/guitaripod/shotcaller/releases/tag/v0.2.0) · Py ⭐0 — An LLM game master, DOOM-style overlays and an end-of-match map vote for IW4x
-- [prebake 0.1.0](https://github.com/guitaripod/prebake/releases/tag/0.1.0) · Rust ⭐1 — Bakes Steam's Vulkan shader caches while you are away
+- [prebake 0.1.0](https://github.com/guitaripod/prebake/releases/tag/0.1.0) · Rust ⭐2 — Bakes Steam's Vulkan shader caches while you are away
 - [rc-tui 0.5.0](https://github.com/guitaripod/rc-tui/releases/tag/0.5.0) · Rust ⭐0 — RevenueCat overview in the terminal.
 - [clicker 0.2.3](https://github.com/guitaripod/clicker/releases/tag/v0.2.3) · Rust ⭐0 — Agent-native Apple TV remote
 - [gpulens 0.1.2](https://github.com/guitaripod/gpulens/releases/tag/0.1.2) · Rust ⭐0 — GPU monitor, in plain language. NVIDIA Linux native TUI with an optional local-LLM helper.

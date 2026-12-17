@@ -9,9 +9,9 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailscode-server 1.71.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.71.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
-- [Tailscode 2.0.1](https://github.com/guitaripod/Tailscode/releases/tag/v2.0.1) · Swift ⭐19 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
-- [flaccy Flaccy Server 1.5.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.5.0) · Swift ⭐7 — A multi-platform music player
+- [flaccy Flaccy for Linux 2.3.1](https://github.com/guitaripod/flaccy/releases/tag/linux-v2.3.1) · Swift ⭐7 — A multi-platform music player
+- [tailscode-server 1.71.1](https://github.com/guitaripod/tailscode-server/releases/tag/1.71.1) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [Tailscode 2.0.2](https://github.com/guitaripod/Tailscode/releases/tag/v2.0.2) · Swift ⭐20 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
 - [CodingAgentKit 0.92.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.92.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [tailbox Tailbox 0.1.3](https://github.com/guitaripod/tailbox/releases/tag/0.1.3) · Swift ⭐0 — Dropbox-shaped file access over Tailscale for Linux and macOS
 - [Crucible Crucible Server 0.12.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.12.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
@@ -30,7 +30,7 @@
 - [previewd 0.1.0](https://github.com/guitaripod/previewd/releases/tag/0.1.0) · Swift ⭐0 — Run iOS app on a Mac's simulator and watch, inspect and touch it from anywhere.
 - [emojipick 0.1.6](https://github.com/guitaripod/emojipick/releases/tag/v0.1.6) · Rust ⭐2 — A fast emoji picker for KDE Plasma Wayland
 - [MidgarKit 3.1.2](https://github.com/guitaripod/MidgarKit/releases/tag/3.1.2) · Swift ⭐0 — 
-- [psybeam 1.1.3](https://github.com/guitaripod/psybeam/releases/tag/1.1.3) · Swift ⭐2 — Real-time voice-to-voice travel interpreter for iOS
+- [psybeam 1.1.3](https://github.com/guitaripod/psybeam/releases/tag/1.1.3) · Swift ⭐1 — Real-time voice-to-voice travel interpreter for iOS
 - [PayDay 1.1.3](https://github.com/guitaripod/PayDay/releases/tag/1.1.3) · Swift ⭐0 — EU e-invoicing app (Factur-X / EN 16931 / Peppol)
 - [pixie 1.6.1](https://github.com/guitaripod/pixie/releases/tag/1.6.1) · Swift ⭐3 — Image Generation Platform
 - [appofthedead 1.4.10](https://github.com/guitaripod/appofthedead/releases/tag/1.4.10) · Swift ⭐0 — Learn afterlife beliefs from around the world

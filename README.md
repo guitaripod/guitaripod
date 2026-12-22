@@ -9,8 +9,8 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailscode-server 1.79.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.79.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
-- [flaccy Flaccy Server 1.6.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.6.0) · Swift ⭐8 — A multi-platform music player
+- [tailscode-server 1.84.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.84.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [flaccy Flaccy Server 1.6.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.6.0) · Swift ⭐7 — A multi-platform music player
 - [Tailscode 2.1](https://github.com/guitaripod/Tailscode/releases/tag/v2.1) · Swift ⭐22 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
 - [omp-bridge v0.22.4](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.4) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
 - [CodingAgentKit 0.92.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.92.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
@@ -72,10 +72,10 @@
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │                              Technologies                                    │
 ├──────────────────────────────────────────────────────────────────────────────┤
-│ Swift      ████████████████████████████████████░░░░░░░░░░░░░░  73.9% │
-│ Rust       ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  15.2% │
-│ Python     █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   3.3% │
-│ TypeScript ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   2.0% │
+│ Swift      █████████████████████████████████████░░░░░░░░░░░░░  74.9% │
+│ Rust       ███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  14.8% │
+│ Python     █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   3.0% │
+│ TypeScript ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.9% │
 │ C          ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.4% │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```

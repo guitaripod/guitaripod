@@ -9,14 +9,14 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailscode-server 1.87.3](https://github.com/guitaripod/tailscode-server/releases/tag/1.87.3) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [Tailscode 2.3](https://github.com/guitaripod/Tailscode/releases/tag/v2.3) · Swift ⭐22 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
+- [flaccy Flaccy Server 1.8.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.8.0) · Swift ⭐7 — A multi-platform music player
+- [tailscode-server 1.89.1](https://github.com/guitaripod/tailscode-server/releases/tag/1.89.1) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [Crucible Crucible Server 0.16.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.16.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
+- [CodingAgentKit 0.112.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.112.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [unrager 0.35.0](https://github.com/guitaripod/unrager/releases/tag/0.35.0) · Swift ⭐15 — Take the rage out of your x.com timeline
-- [CodingAgentKit 0.109.1](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.109.1) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
-- [flaccy Flaccy Server 1.7.1](https://github.com/guitaripod/flaccy/releases/tag/server-v1.7.1) · Swift ⭐7 — A multi-platform music player
-- [Tailscode 2.1](https://github.com/guitaripod/Tailscode/releases/tag/v2.1) · Swift ⭐22 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
 - [omp-bridge v0.22.4](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.4) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
 - [tailbox Tailbox 0.1.3](https://github.com/guitaripod/tailbox/releases/tag/0.1.3) · Swift ⭐0 — Dropbox-shaped file access over Tailscale for Linux and macOS
-- [Crucible Crucible Server 0.12.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.12.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
 - [glint 0.3.0](https://github.com/guitaripod/glint/releases/tag/v0.3.0) · Rust ⭐0 — Fast screenshots for KDE Plasma Wayland
 - [kettle kettle 0.1.0-alpha.1](https://github.com/guitaripod/kettle/releases/tag/0.1.0-alpha.1) · Rust ⭐0 — A lean native Steam library client for Linux
 - [swiftnav.nvim v0.1.5](https://github.com/guitaripod/swiftnav.nvim/releases/tag/v0.1.5) · Lua ⭐1 — Xcode-style navigation for Swift in Neovim

@@ -9,8 +9,8 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
+- [tailscode-server 1.92.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.92.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
 - [remoteplay-display 2.0.0](https://github.com/guitaripod/remoteplay-display/releases/tag/2.0.0) · Py ⭐6 — Stream games from KDE Plasma at the client's resolution and refresh rate: Steam Remote Play and Sunshine sessions run on a dummy plug
-- [tailscode-server 1.90.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.90.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
 - [CodingAgentKit 0.113.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.113.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [flaccy Flaccy Server 1.9.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.9.0) · Swift ⭐7 — A multi-platform music player
 - [Tailscode 2.3](https://github.com/guitaripod/Tailscode/releases/tag/v2.3) · Swift ⭐22 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.

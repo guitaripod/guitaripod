@@ -9,9 +9,10 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailscode-server 1.97.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.97.0) · Swift ⭐1 — The server Tailscode connects to any ACP agent as HTTP sessions with live streams
+- [tailscode-server 1.103.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.103.0) · Swift ⭐1 — The server Tailscode connects to: Claude Code, opencode, Codex and any ACP agent on your own computer, reached over Tailscale
+- [remoteplay-display 2.1.0](https://github.com/guitaripod/remoteplay-display/releases/tag/2.1.0) · Py ⭐7 — Stream games from KDE Plasma at the client's resolution and refresh rate
+- [GeminiKit 2.0.0](https://github.com/guitaripod/GeminiKit/releases/tag/2.0.0) · Swift ⭐12 — A comprehensive Swift SDK for the Google Gemini API
 - [CodingAgentKit 0.117.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.117.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
-- [remoteplay-display 2.0.0](https://github.com/guitaripod/remoteplay-display/releases/tag/2.0.0) · Py ⭐6 — Stream games from KDE Plasma at the client's resolution and refresh rate
 - [flaccy Flaccy Server 1.9.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.9.0) · Swift ⭐7 — A multi-platform music player
 - [Tailscode 2.3](https://github.com/guitaripod/Tailscode/releases/tag/v2.3) · Swift ⭐22 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
 - [Crucible Crucible Server 0.16.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.16.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
@@ -48,7 +49,6 @@
 - [pokedex-llm-benchmark 3.0.0](https://github.com/guitaripod/pokedex-llm-benchmark/releases/tag/3.0.0) · JS ⭐3 — Pokedex benchmark for LLMs
 - [cp2077-fov-always-120 1.0.0](https://github.com/guitaripod/cp2077-fov-always-120/releases/tag/1.0.0) · Lua ⭐0 — Cyberpunk 2077 FOV 120 always mod
 - [tonight 0.1.2](https://github.com/guitaripod/tonight/releases/tag/0.1.2) · Rust ⭐0 — A decision engine for your Steam library
-- [tokenmaxxing 0.3.0](https://github.com/guitaripod/tokenmaxxing/releases/tag/0.3.0) · Rust ⭐0 — Native LLM usage dashboards for KDE and macOS
 <!-- End Recent Releases -->
 
 ### `$ cat ~/blog/latest`

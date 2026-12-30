@@ -9,13 +9,13 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailscode-server 1.103.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.103.0) · Swift ⭐1 — The server Tailscode connects to: Claude Code, opencode, Codex and any ACP agent on your own computer, reached over Tailscale
-- [remoteplay-display 2.1.0](https://github.com/guitaripod/remoteplay-display/releases/tag/2.1.0) · Py ⭐7 — Stream games from KDE Plasma at the client's resolution and refresh rate
+- [tailscode-server 1.105.2](https://github.com/guitaripod/tailscode-server/releases/tag/1.105.2) · Swift ⭐1 — The server Tailscode connects to: Claude Code, opencode, Codex and any ACP agent on your own computer, reached over Tailscale
+- [Crucible Crucible Server 0.19.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.19.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
+- [remoteplay-display 2.2.0](https://github.com/guitaripod/remoteplay-display/releases/tag/2.2.0) · Py ⭐8 — Stream games from KDE Plasma at the client's resolution and refresh rate
+- [CodingAgentKit 0.123.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.123.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [GeminiKit 2.0.0](https://github.com/guitaripod/GeminiKit/releases/tag/2.0.0) · Swift ⭐12 — A comprehensive Swift SDK for the Google Gemini API
-- [CodingAgentKit 0.117.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.117.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
 - [flaccy Flaccy Server 1.9.0](https://github.com/guitaripod/flaccy/releases/tag/server-v1.9.0) · Swift ⭐7 — A multi-platform music player
 - [Tailscode 2.3](https://github.com/guitaripod/Tailscode/releases/tag/v2.3) · Swift ⭐22 — Claude Code, opencode, Oh My Pi and any ACP agent on your own machines.
-- [Crucible Crucible Server 0.16.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.16.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
 - [unrager 0.35.0](https://github.com/guitaripod/unrager/releases/tag/0.35.0) · Swift ⭐15 — Take the rage out of your x.com timeline
 - [omp-bridge v0.22.4](https://github.com/guitaripod/omp-bridge/releases/tag/v0.22.4) · Swift ⭐2 — Oh My Pi as structured HTTP sessions, on claude-bridge's wire protocol
 - [tailbox Tailbox 0.1.3](https://github.com/guitaripod/tailbox/releases/tag/0.1.3) · Swift ⭐0 — Dropbox-shaped file access over Tailscale for Linux and macOS

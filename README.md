@@ -9,7 +9,7 @@
 ### `$ gh release list`
 
 <!-- Recent Releases -->
-- [tailscode-server 1.105.2](https://github.com/guitaripod/tailscode-server/releases/tag/1.105.2) · Swift ⭐1 — The server Tailscode connects to: Claude Code, opencode, Codex and any ACP agent on your own computer, reached over Tailscale
+- [tailscode-server 1.108.0](https://github.com/guitaripod/tailscode-server/releases/tag/1.108.0) · Swift ⭐1 — The server Tailscode connects to: Claude Code, opencode, Codex and any ACP agent on your own computer, reached over Tailscale
 - [Crucible Crucible Server 0.19.0](https://github.com/guitaripod/Crucible/releases/tag/server-v0.19.0) · Swift ⭐3 — A native Plex client for Linux, iPhone, iPad and Apple TV
 - [remoteplay-display 2.2.0](https://github.com/guitaripod/remoteplay-display/releases/tag/2.2.0) · Py ⭐8 — Stream games from KDE Plasma at the client's resolution and refresh rate
 - [CodingAgentKit 0.123.0](https://github.com/guitaripod/CodingAgentKit/releases/tag/0.123.0) · Swift ⭐0 — Swift package for driving opencode, Claude Code and Oh My Pi over HTTP + SSE
